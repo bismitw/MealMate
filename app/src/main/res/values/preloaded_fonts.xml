@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preloaded_fonts" translatable="false">
+        <item>@font/</item>
+        <item>@font/alumni_sans_inline_one</item>
+        <item>@font/biz_udpmincho</item>
+    </array>
+</resources>
