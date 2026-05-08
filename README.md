@@ -138,4 +138,4 @@ Instrumentation tests (device/emulator required):
 
 ## License
 
-No license file is currently included in this repository. Add one if you plan to distribute the project.
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
